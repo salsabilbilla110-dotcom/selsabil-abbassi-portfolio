@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://salsabilbilla110-dotcom.github.io/selsabil-abbassi-portfolio/sitemap.xml

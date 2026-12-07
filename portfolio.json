@@ -1,0 +1,157 @@
+{
+  "schemaVersion": 3,
+  "personal": {
+    "name": "Selsabil ABBASSI",
+    "title": "URPAN PLANNING student",
+    "availability": "Available for freelance",
+    "showGithubStats": true,
+    "photoUrl": "",
+    "photoX": 50,
+    "photoY": 50,
+    "photoZoom": 1,
+    "bio": "I'm a third-year Computer Science student who enjoys building small tools that make everyday life a little easier. I'm looking for an internship where I can learn from a kind, curious team.",
+    "email": "salsabilbilla110@gmail.com",
+    "location": "Khenchela, Algeria",
+    "linkedin": "",
+    "github": "https://github.com/salsabilbilla110-dotcom",
+    "otherLinks": []
+  },
+  "education": [
+    {
+      "id": "education-f1ef48f0-f75f-4f9b-80b2-e38f14e2d21b",
+      "institution": "University of CONSTANTINE 3",
+      "degree": "BSc Computer Science",
+      "graduationYear": 2026,
+      "description": "Relevant modules: Data Structures, Web Development, Databases."
+    }
+  ],
+  "experience": [
+    {
+      "id": "experience-00401206-fe8b-436f-9897-418b2cf5b079",
+      "role": "Web Development Intern",
+      "organization": "Bright Labs",
+      "period": "Jun 2025 – Aug 2025",
+      "description": "Built reusable UI components in React and helped ship a customer dashboard used by 2,000+ people."
+    }
+  ],
+  "skills": [
+    {
+      "id": "skill-bfb1e2a7-cb37-4433-adf5-b43fd752d7b3",
+      "name": "TypeScript",
+      "proficiency": "Advanced"
+    },
+    {
+      "id": "skill-17e11e17-fbfe-4278-b429-4bca133a6e5a",
+      "name": "Python",
+      "proficiency": "Beginner"
+    },
+    {
+      "id": "skill-4a94f60c-1f6e-4f88-9da2-a727c86a641f",
+      "name": "Git",
+      "proficiency": "Beginner"
+    },
+    {
+      "id": "skill-488c09f9-54bd-4d4d-9e36-d523b9e832e7",
+      "name": "React",
+      "proficiency": "Intermediate"
+    }
+  ],
+  "projects": [
+    {
+      "id": "project-97cf340e-6f4d-4b43-9e52-7330078c98b1",
+      "title": "Campus events app",
+      "description": "A mobile-friendly web app that lists student events and lets clubs post updates. Built with React and Firebase.",
+      "links": [
+        {
+          "id": "link-6a1a453f-5097-4c95-9fff-7a2f6b337d06",
+          "label": "Live demo",
+          "url": "https://campus-events.example.com"
+        },
+        {
+          "id": "link-6bca55b1-d8ba-496b-a20b-d0c59a6e0cc2",
+          "label": "Source",
+          "url": "https://github.com/amina-yusuf/campus-events"
+        }
+      ],
+      "imageUrl": "",
+      "tags": [
+        "React",
+        "Firebase",
+        "TypeScript"
+      ],
+      "startDate": "2025",
+      "endDate": "",
+      "featured": true
+    },
+    {
+      "id": "project-1acd27a6-98c1-4cfe-9609-371effe35e17",
+      "title": "Study timer",
+      "description": "A tiny focus timer with a Pomodoro mode and simple stats. My first project using TypeScript.",
+      "links": [
+        {
+          "id": "link-f8c0fdda-d578-487c-b71f-48be1b51e202",
+          "label": "Source",
+          "url": "https://github.com/amina-yusuf/study-timer"
+        }
+      ],
+      "imageUrl": "",
+      "tags": [
+        "TypeScript",
+        "CSS"
+      ],
+      "startDate": "2024",
+      "endDate": "",
+      "featured": false
+    }
+  ],
+  "publications": [],
+  "certifications": [
+    {
+      "id": "certification-a32fe97a-c1d0-45de-834a-f14bab5118de",
+      "name": "Responsive Web Design",
+      "issuer": "freeCodeCamp",
+      "year": 2026,
+      "url": "https://freecodecamp.example.com/cert"
+    }
+  ],
+  "awards": [],
+  "customSections": [],
+  "visibility": {
+    "hero": true,
+    "about": true,
+    "education": true,
+    "experience": true,
+    "skills": true,
+    "projects": true,
+    "publications": true,
+    "certifications": true,
+    "awards": true,
+    "custom": true,
+    "contact": true
+  },
+  "sectionOrder": [
+    "about",
+    "education",
+    "experience",
+    "skills",
+    "projects",
+    "publications",
+    "certifications",
+    "awards",
+    "custom",
+    "contact"
+  ],
+  "sectionTitles": {},
+  "theme": {
+    "template": "editorial",
+    "primaryColor": "#1f2937",
+    "fontSet": "system",
+    "background": "mesh",
+    "colorMode": "light",
+    "surfaceRadius": "sharp",
+    "density": "compact",
+    "showNav": true,
+    "heroStyle": "centered"
+  },
+  "updatedAt": "2026-12-07T09:19:36.114Z"
+}
